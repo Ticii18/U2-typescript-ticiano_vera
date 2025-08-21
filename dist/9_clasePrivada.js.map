@@ -1,0 +1,1 @@
+{"version":3,"file":"9_clasePrivada.js","sourceRoot":"","sources":["../src/9_clasePrivada.ts"],"names":[],"mappings":";;AAAA,MAAM,GAAG;IACL,KAAK,GAAU,EAAE,CAAC;IAElB,KAAK;QACD,OAAO,CAAC,GAAG,CAAC,cAAc,IAAI,CAAC,KAAK,IAAI,CAAC,CAAA;IAC7C,CAAC;IAED,OAAO;QACH,OAAO,IAAI,CAAC,KAAK,CAAC;IACtB,CAAC;CAEJ"}
